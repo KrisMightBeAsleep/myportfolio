@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзывы</title>
+    <link rel="stylesheet" href="responses.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- подключение базы данных от firebase -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+   <div class="page-content">
+    <header class="navbar">
+      <div class="nav-left">
+        <a href="main.html" class="logo">
+          Моё портфолио
+        </a>
+        <nav>
+          <ul class="nav-list">
+            <li><a href="main.html">Домашняя страница</a></li>
+             <li><a href="interests.html">Личные Интересы</a></li>
+             <li><a href="achievements.html">Достижения</a></li>
+             <li><a href="responses.html">Отзывы</a></li>
+             <li><a href="progress.html">Навыки</a></li>
+             
+          </ul>
+        </nav>
+      </div>
+      <div class="nav-right">
+        <div class="user-menu">
+          <span class="avatar-small">K</span>
+          <span class="username">KrisIsAwake</span>
+          <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+        <div class="dropdown-menu" id="dropdownMenu">
+          <a href="main.html">Домашняя страница</a>
+          <a href="interests.html">Личные Интересы</a>
+          <a href="achievements.html">Достижения</a>
+          <a href="responses.html">Отзывы</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- отзывы -->
+    <main class="profile-card">
+      <h2>Оставить отзыв</h2>
+      <p>Оставьте мнение о моем портфолио</p>
+
+      <!-- форма для заполнения -->
+      <form id="responseForm">
+        <input type="text" id="userName" placeholder="Ваш ник:" required>
+        <textarea id="responseInput" placeholder="Оставьте тут отзыв" required></textarea>
+        <button type="submit">Отправить отзыв</button>
+      </form>
+
+      <div class="notes-section">
+        <h2>Все отзывы</h2>
+        <div id="responsesContainer"></div>
+      </div>
+    </main>
+   </div>
+
+   <!-- оствальные скрипты  -->
+   <script src="responses.js"></script>
+   <script src="script.js"></script>
+</body>
+</html>

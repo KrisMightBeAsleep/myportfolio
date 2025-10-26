@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="interests.js"></script>
+    <script src="script.js"></script>
+    <title>Интересы</title>
+</head>
+<body>
+    <div class="page-content">
+    <!-- навигация -->
+    <header class="navbar">
+      <div class="nav-left">
+        <a href="main.html" class="logo">
+          Моё портфолио
+        </a>
+        <nav>
+          <ul class="nav-list">
+            <li><a href="main.html">Домашняя страница</a></li>
+             <li><a href="interests.html">Личные Интересы</a></li>
+             <li><a href="achievements.html">Достижения</a></li>
+             <li><a href="responses.html"> Отзывы </a></li>
+             <li><a href="progress.html">Навыки</a></li>
+             
+          </ul>
+        </nav>
+      </div>
+      <div class="nav-right">
+        <div class="user-menu">
+          <span class="avatar-small">K</span>
+          <span class="username">KrisIsAwake</span>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        <div class="dropdown-menu" id="dropdownMenu">
+        <a href="main.html">Домашняя страница</a>
+        <a href="interests.html">Личные Интересы</a>
+        <a href="achievements.html">Достижения</a>
+        <a href="responses.html">Отзывы</a>
+        
+        </div>
+      </div>
+
+
+    </header>
+
+    <!-- секция личных интересов -->
+    <main class="profile-card">
+      <h2>Личные Интересы</h2>
+      <p>Здесь будет описано, чем я увлекаюсь.</p>
+       <div class="interests-grid">
+    <!-- 1 -->
+    <div class="interest-card">
+      <img src="assets/imagesforthething/programming.png" alt="Интерес 1" class="interest-img" />
+      <div class="interest-header" onclick="toggleDescription('desc1')">
+        <span>Программирование</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div id="desc1" class="interest-description">
+        <p>Увлекаюсь программированием, в свободное время верстаю проекты, сайты, зачастую, для любимых мне людей, но так же делаю проекты для своего удовольствия, стараюсь участвовать в Хакатонах и т.д </p>
+        <p>Имею хорошие знания в HTML, CSS, JS, Python и учу React, средние навыки имею в C# (Unity и Windows Forms), Solidity, Swift. При необходимости могу работать над дизайном проекта в таких программах как Photoshop, Illustrator, Figma и т.д </p>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="interest-card">
+      <img src="assets/imagesforthething/limbussy.png" alt="Интерес 2" class="interest-img" />
+      <div class="interest-header" onclick="toggleDescription('desc2')">
+        <span>Limbus Company</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div id="desc2" class="interest-description">
+        <p>Хоть тут и есть отдельная категория для игр, я считаю, что эта игра в последнее время сильно повлияла на меня и мою жизнь.</p>
+        <p>Её сюжет, персонажи, музыка, морали правда повлияли на меня. Эта игра научила меня не убегать от своих проблем,  а противостоять им и идти вперёд. </p>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="interest-card">
+      <img src="assets/imagesforthething/Mili.png" alt="Интерес 3" class="interest-img" />
+      <div class="interest-header" onclick="toggleDescription('desc3')">
+        <span>Музыка</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div id="desc3" class="interest-description">
+        <p>Хоть я и могу считать себя меломаном, но особенно сильно мне нравится группа Mili и их музыка, которая вызывает у меня большие эмоции.</p>
+      </div>
+    </div>
+
+    <!-- 4 -->
+     <div class="interest-card">
+      <img src="assets/imagesforthething/thepianist.png" alt="Интерес 4" class="interest-img" />
+      <div class="interest-header" onclick="toggleDescription('desc4')">
+        <span>Игра на синтезаторе</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div id="desc4" class="interest-description">
+        <p>Играю на синтезаторе, хоть пока и не так хорошо, но я стараюсь уделять этому время если оно есть</p>
+      </div>
+    </div>
+  </div>
+
+
+     <!-- 5 -->
+    <div class="interest-card">
+      <img src="assets/imagesforthething/english.png" alt="Интерес 5" class="interest-img" />
+      <div class="interest-header" onclick="toggleDescription('desc5')">
+        <span>Изучение языков</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div id="desc5" class="interest-description">
+        <p>Мне нравится знать языки, особенно Английский. Я изучаю английский около..5-6 лет? Но скорее, большую часть этого времени я потреблял английскую медию, фильмы, игры, тикток, и прочее, от чего и имею широкие знания в этой сфере</p>
+        <p>В целом, из языков я знаю Русский, Казахский, Английский и немножко Немецкого, хоть и изучение этого языка я преостановил в связи с нехваткой времени</p>
+        <p>Участвовал в различных олимпиадах по Английском, в том числе городской. (дипломы)</p>
+      </div>
+
+
+         <!-- 6 -->
+    <div class="interest-card">
+      <img src="assets/imagesforthething/gaming.png" alt="Интерес 6" class="interest-img" />
+      <div class="interest-header" onclick="toggleDescription('desc6')">
+        <span>Игры</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div id="desc6" class="interest-description">
+         <p>Как и любой другой подросток, я люблю играть в игры. В целом играю в Роблокс, Майнкрафт, Ассету Корсу (без руля к сожалению), Донт Старв, Клеш Рояль (В школе на переменах), и Андертейл/Дельтарун (как только там выходят обновления)</p>
+    </div>
+  
+    </div>
+  
+
+  </div>
+
+
+   
+
+
+
+    </main>
+   </div>
+</body>
+</html>

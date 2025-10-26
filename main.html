@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Моё портфолио</title>
+</head>
+<body>
+   <div class="page-content">
+    <!-- хрень для навигации топ бар-->
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="main.html" class="logo">
+        Моё портфолио 
+      </a>
+
+      <nav>
+        <ul class="nav-list">
+          <li><a href="main.html">Домашняя страница</a></li>
+           <li><a href="interests.html">Личные Интересы</a></li>
+           <li><a href="achievements.html"> Достижения </a></li>
+           <li><a href="responses.html"> Отзывы </a></li>
+           <li><a href="progress.html">Навыки</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-right">
+      <div class="user-menu">
+        <span class="avatar-small">K</span>
+        <span class="username">KrisIsAwake</span>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        <div class="dropdown-menu" id="dropdownMenu">
+        <a href="main.html">Домашняя страница</a>
+        <a href="interests.html">Личные Интересы</a>
+        <a href="achievements.html">Достижения</a>
+        <a href="responses.html">Отзывы</a>
+</div>
+</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- лимбус компани карточка profile card thing -->
+  <main class="profile-card">
+    <!-- Баннер -->
+    <div class="banner">
+      <img src="assets/imagesforthething/bannerbg.jpg" alt="Баннер" />
+    </div>
+
+        <!-- аватар -->
+   <div class="avatar-wrapper">
+  <div class="avatar-circle">
+    <img src="assets/imagesforthething/avatar.png" alt="Аватар" class="avatar-img" />
+    </div>
+      </div>
+
+          <!-- секция информации -->
+    <div class="info-section">
+      <div class="username-row">
+        <h1 class="username">KrisIsAwake<span class="tag"></span></h1>
+      </div>
+
+      <div class="badges">
+      <img src="assets/imagesforthething/html.png" alt="HTML" class="badge-img" />
+      <img src="assets/imagesforthething/css.png" alt="CSS" class="badge-img" />
+      <img src="assets/imagesforthething/js.png" alt="JavaScript" class="badge-img" />
+      <img src="assets/imagesforthething/yisang.png" alt="HTML" class="badge-img" />
+      </div>
+
+      
+
+      <!-- про меня -->
+      <div class="section">
+        <h3 class="section-title">Про меня</h3>
+        <p class="section-content">
+          17 лет. Учусь на веб-разработчика/разработчика. Уровень английского - C1, стараюсь быть лучше. 
+        </p>
+      </div>
+
+      <!-- информация -->
+      <div class="info-grid">
+        <div class="info-item">
+          <span class="label">Место проживания</span>
+          <span class="value">г.Караганда, Казахстан</span>
+        </div>
+        <div class="info-item">
+          <span class="label">Пол</span>
+          <span class="value">Мужской</span>
+        </div>
+        <div class="info-item">
+          <span class="label">День рождения</span>
+          <span class="value">21 ноября 2008 год.</span>
+        </div>
+        <div class="info-item">
+          <span class="label"> Главные качества </span>
+          <span class="value">Адаптивность, умение работать в команде, ответственность, стремление быть лучше, учиться. </span>
+        </div>
+        <div class="info-item">
+          <span class="label"> Email</span>
+          <span class="value">krisisntsleeping@gmail.com</span>
+        </div>
+        <div class="info-item">
+          <span class="label"> Discord </span>
+          <span class="value"> #krisisnotawake</span>
+        </div>
+        
+      </div>
+    </div>
+
+    <!-- соцсети -->
+    <div class="social-links">
+      <a href="https://t.me/krisisawake" class="social-btn">Telegram</a>
+      <a href="https://github.com/KrisMightBeAsleep" class="social-btn">Github</a>
+      <a href="https://discord.gg/Zh6ntxAS" class="social-btn">Discord </a>
+     
+    </div>
+   </div>
+  
+</body>
+</html>

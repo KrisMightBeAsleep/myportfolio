@@ -1,0 +1,556 @@
+/* слброс */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'customfont';
+}
+
+@font-face {
+  font-family: 'customfont';
+  src: url('assets/fonts/Montserrat-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  background: #121214;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+/* === навигация === */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #1a1a1d;
+  border-bottom: 1px solid #333;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.logo svg {
+  margin-right: 8px;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.nav-list a {
+  color: #ccc;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.nav-list a:hover {
+  background: #222;
+  color: #fff;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.user-menu {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.avatar-small {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.username {
+  font-weight: bold;
+  color: #fff;
+}
+
+.menu-btn {
+  background: #222;
+  border: 1px solid #444;
+  color: #fff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+/* === карточка профиля === */
+.profile-card {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #1a1a1d;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  position: relative;
+}
+
+/* баннер */
+.banner {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 12px 12px 0 0;
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.8);
+}
+
+/* аватарка */
+.avatar-wrapper {
+  position: absolute;
+  top: 250px;
+  left: 40px;
+  z-index: 10;
+}
+
+.avatar-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #1a1a1d;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.avatar-letter {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* информация */
+.info-section {
+  padding-top: 60px;
+  padding-left: 110px;
+  padding-right: 20px;
+}
+
+.username-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.username {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.tag {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+
+.badges {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+  font-size: 1.2rem;
+}
+
+.badge {
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.badge.green {
+  background: #00b894;
+  color: #fff;
+}
+
+.badge.blue {
+  background: #00cec9;
+  color: #fff;
+}
+
+.badge.white {
+  background: #6c5ce7;
+  color: #fff;
+}
+
+.section {
+  margin: 1.5rem 0;
+}
+
+.section-title {
+  font-size: 0.9rem;
+  color: #999;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.section-content {
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin: 1rem 0;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 0.8rem;
+  color: #999;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.value {
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+/* соцсети */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #333;
+  justify-content: center;
+}
+
+.social-btn {
+  background: #222;
+  color: #fff;
+  padding: 0.6rem 1rem;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.social-btn:hover {
+  background: #333;
+  transform: translateY(-2px);
+}
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.badge-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  object-fit: contain;
+  margin: 0 2px;
+  filter: brightness(0.9);
+  transition: transform 0.2s;
+}
+
+.badge-img:hover {
+  transform: scale(1.1);
+}
+
+/* анимация для появления */
+.page-content {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s ease-out forwards;
+}
+
+/* сетка для интересов */
+.interests-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.interest-card {
+  background: #1a1a1d;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.interest-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  filter: brightness(0.9);
+}
+
+.interest-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 1rem;
+  background: #222;
+  cursor: pointer;
+  font-weight: bold;
+  color: #fff;
+  transition: background 0.2s;
+}
+
+.interest-header:hover {
+  background: #333;
+}
+
+.arrow {
+  font-size: 0.8rem;
+  transition: transform 0.2s;
+}
+
+/* описание */
+.interest-description {
+  padding: 1rem;
+  background: #121214;
+  color: #ccc;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-out, opacity 0.4s ease-out, transform 0.4s ease-out;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  opacity: 0;
+  transform: translateY(-10px); 
+}
+
+.interest-description.open {
+  max-height: 500px;
+  opacity: 1;
+  transform: translateY(0); 
+}
+
+/* сетка для достижений */
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.achievement-card {
+  background: #1a1a1d;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+}
+
+.achievement-img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  filter: brightness(0.9);
+}
+
+.achievement-info {
+  padding: 1rem;
+  background: #121214;
+  color: #ccc;
+}
+
+.achievement-info h3 {
+  color: #fff;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.achievement-info p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.menu-btn {
+  background: #222;
+  border: 1px solid #444;
+  color: #fff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* выпадающее меню справа  */
+.dropdown-menu {
+  position: absolute;
+  top: 50px;
+  right: 20px;
+  background: #1a1a1d;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  width: 200px;
+  z-index: 1000;
+  display: none;
+  overflow: hidden;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 0.8rem 1rem;
+  color: #ccc;
+  text-decoration: none;
+  border-bottom: 1px solid #333;
+  transition: background 0.2s;
+}
+
+.dropdown-menu a:last-child {
+  border-bottom: none;
+}
+
+.dropdown-menu a:hover {
+  background: #222;
+  color: #fff;
+}
+
+/* === Активное меню === */
+.dropdown-menu.active {
+  display: block;
+}
+
+.skill-item {
+  margin-bottom: 1.5rem;
+}
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  color: #fff;
+  font-weight: bold;
+}
+
+.skill-bar {
+  height: 10px;
+  background: #222;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.skill-level {
+  height: 100%;
+  background: linear-gradient(90deg, #ffffff, #004df3);
+  border-radius: 5px;
+  transition: width 1s ease-in-out;
+}
+
+
+
+  /* для анимации фейд ин */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+  /* адаптивность страницы */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .nav-left, .nav-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .profile-card {
+    margin: 1.5rem auto;
+    padding: 1.5rem;
+  }
+
+  .banner {
+    height: 150px;
+  }
+
+  .avatar-wrapper {
+    top: 120px;
+    left: 15px;
+  }
+
+  .avatar-circle {
+    width: 60px;
+    height: 60px;
+  }
+
+  .avatar-letter {
+    font-size: 1.5rem;
+  }
+
+  .info-section {
+    padding-top: 40px;
+    padding-left: 90px;
+  }
+
+  .username-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  
+}
